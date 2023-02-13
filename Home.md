@@ -42,13 +42,17 @@ Variabelen -> logica (console.log) -> functions
 2 verschillende soorten scope: function en block
 
 Function test (){
+
  Const = test
+
 }
 
 ***
 
 {
+
  Const = test
+
 }
 
 ***
