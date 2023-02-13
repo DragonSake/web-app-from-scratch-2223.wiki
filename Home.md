@@ -4,7 +4,7 @@ Welcome to the web-app-from-scratch-2223 wiki!
 
 # Maandag 6 februari 2023
 
-Kick-off
+## Kick-off
 
 Schetsen vanuit cirkels, vierkanten en driehoeken.
 
