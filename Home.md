@@ -25,7 +25,7 @@ Hierna hebben we gevote op het beste idee.
 
 Script in de head werkt als je
 
-<script src="script/js.js" </script>
+<script src="script/js.js" defer</script>
 
 ***
 
