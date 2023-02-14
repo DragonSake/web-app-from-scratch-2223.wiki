@@ -19,6 +19,8 @@ Hierna hebben we gevote op het beste idee.
 ***
 # Dinsdag 7 februari 2023
 
+### Aantekeningen college
+
 Script in de head werkt als je
 
 <script src="script/js.js" defer</script>
