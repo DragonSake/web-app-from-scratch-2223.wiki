@@ -12,6 +12,10 @@ As a student Digital Design, I want to look at inspiring web design quotes, to g
 
 ***
 
+### Aantekeningen college
+
+***
+
 ### Schetsen
 
 
