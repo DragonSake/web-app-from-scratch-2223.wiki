@@ -12,9 +12,9 @@ As a student Digital Design, I want to look at inspiring web design quotes, to g
 
 ***
 
-### Aantekeningen college
+### Moodboard
 
-***
+![Quote moodboard](https://user-images.githubusercontent.com/40611000/218709568-a2c09d62-ed1b-43a3-85ff-13fcd29b8b74.jpg)
 
 ### Schetsen
 
