@@ -31,5 +31,7 @@ As a student Digital Design, I want to look at inspiring web design quotes, to g
 3. https://forum.freecodecamp.org/t/free-api-inspirational-quotes-json-with-code-examples/311373
 https://type.fit/api/quotes
 
+***
+
 ### Aantekeningen college
 
