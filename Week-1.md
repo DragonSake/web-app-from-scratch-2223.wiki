@@ -88,7 +88,7 @@ H1.insertAdjacentHTML(‘beforeend’,   for ${name} )
 
 ### Moodboard
 
-![Moodboard](https://user-images.githubusercontent.com/40611000/218429280-6d4d477b-9bf4-4d39-9bbf-d57d75098193.jpg)
+![Moodboard](https://user-images.githubusercontent.com/40611000/218705948-2db222a9-919b-4eed-89b7-46ac73d5bc80.jpg)
 
 ### Visitekaartje
 
