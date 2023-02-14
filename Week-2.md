@@ -6,6 +6,17 @@ Design en bouw een Single Page Web App gebasseerd op een User Story
 
 ***
 
+### Aantekeningen
+Promise
+Pending, accepted, rejected
+
+Request
+Open, onload, onerror, send
+
+Onload callback functie
+
+***
+
 ### Gekozen User Story
 
 As a student Digital Design, I want to look at inspiring web design quotes, to get some fresh energy when I'm down while working on crazy deadlines. [FDND Web Design Quotes API](https://github.com/cmda-minor-web/web-app-from-scratch-2223/blob/main/course/fdnd-quotes.md)
