@@ -35,12 +35,12 @@ As a student Digital Design, I want to look at inspiring web design quotes, to g
 
 ### API
 
-1. https://quote.api.fdnd.nl/v1/quote (niet meer gebruikt wegens fouten in de tekst)
+1. https://forum.freecodecamp.org/t/free-api-inspirational-quotes-json-with-code-examples/311373
+https://type.fit/api/quotes (gebruikte API)
 
-2. https://quotes.fdnd.nl/api/v1/quotes (niet meer gebruikt wegens CORS)
+2. https://quote.api.fdnd.nl/v1/quote (niet meer gebruikt wegens fouten in de tekst)
 
-3. https://forum.freecodecamp.org/t/free-api-inspirational-quotes-json-with-code-examples/311373
-https://type.fit/api/quotes
+3. https://quotes.fdnd.nl/api/v1/quotes (niet meer gebruikt wegens CORS)
 
 ***
 
