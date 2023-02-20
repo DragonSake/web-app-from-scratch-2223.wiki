@@ -17,3 +17,36 @@ Eerst had ik alleen de import regel, maar dat werkte niet. Daarna heb ik het kun
 ![image](https://user-images.githubusercontent.com/40611000/220130955-493330ef-5498-4910-a9d2-9ea0808ef173.png)
 
 ![image](https://user-images.githubusercontent.com/40611000/220131202-6762d3ea-6626-4761-8026-a557c53b3c03.png)
+
+***
+
+### Issues
+
+Als je bij de laatste quote bent, kan je niet meer verder.
+
+Als je bij de eerste quote bent, kan je niet terug.
+
+Dit heb ik gefixt met deze code:
+
+```
+function prevnext(data) {
+    if (counter > 1642){
+        counter = 0;
+    }else if (counter < 0){
+        counter = 1642;
+    }
+
+    const quote = data[counter].text
+    const naam = data[counter].author
+
+    h2.textContent = `${quote} `;
+    p.textContent =  `~ ${naam} `;
+}
+
+random.addEventListener("click", function() {
+    counter = Math.floor(Math.random() * 1642);
+    prevnext(data);
+});
+```
+
+D
