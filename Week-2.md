@@ -44,7 +44,7 @@ https://type.fit/api/quotes (gebruikte API)
 
 ***
 
-#Dinsdag 21 februari 2023
+# Dinsdag 21 februari 2023
 
 ***
 
