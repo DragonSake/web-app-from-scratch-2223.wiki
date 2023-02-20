@@ -60,6 +60,17 @@ function prevnext(data) {
 ```
 
 ***
+Ik heb de h2 en p veranderd naar blockquote en figcaption
+
+```HTML
+<h2></h2>
+<p></p>
+
+<blockquote></blockquote>
+<figcaption></figcaption>
+```
+
+***
 Vervolgens heb ik de button met de random quote werkend gemaakt met deze code:
 
 ```JS
