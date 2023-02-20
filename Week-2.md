@@ -89,3 +89,7 @@ Wanneer er nog geen data te zien is.
 ### Loading state
 
 Situatie waar de data nog gefetcht moet worden. Of geen internet connectie.
+
+***
+
+### Schetsen
