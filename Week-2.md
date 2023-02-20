@@ -29,7 +29,7 @@ As a student Digital Design, I want to look at inspiring web design quotes, to g
 
 ### Schetsen
 
-
+![Schetsen](https://user-images.githubusercontent.com/40611000/220144033-46ce1f8f-1276-4461-bf98-ad0c5845d8ab.PNG)
 
 ***
 
@@ -93,3 +93,5 @@ Situatie waar de data nog gefetcht moet worden. Of geen internet connectie.
 ***
 
 ### Schetsen
+
+![States](https://user-images.githubusercontent.com/40611000/220144080-e4b767f9-7fc5-4266-8d74-fa7ea998d950.PNG)
