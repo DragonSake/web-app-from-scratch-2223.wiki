@@ -28,7 +28,7 @@ Als je bij de eerste quote bent, kan je niet terug.
 
 Dit heb ik gefixt met deze code:
 
-```
+```JS
 function prevnext(data) {
     if (counter > 1642){
         counter = 0;
@@ -55,7 +55,7 @@ Daarnaast heb ik toegevoegd dat bij een auteur die geen naam heeft, Onbekend kom
 
 Dat heb ik gedaan met de volgende code:
 
-```
+```JS
 if (data[counter].author == null){
         p.textContent =  `~ ${'Onbekend'} `;
     }
