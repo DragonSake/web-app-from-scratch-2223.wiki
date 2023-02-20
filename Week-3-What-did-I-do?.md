@@ -57,7 +57,12 @@ function prevnext(data) {
     h2.textContent = `${quote} `;
     p.textContent =  `~ ${naam} `;
 }
+```
 
+***
+Vervolgens heb ik de button met de random quote werkend gemaakt met deze code:
+
+```JS
 random.addEventListener("click", function() {
     counter = Math.floor(Math.random() * 1642);
     prevnext(data);
