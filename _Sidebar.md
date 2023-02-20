@@ -1,4 +1,4 @@
-## Week 1
+## Visitekaartje + squadpage
 * [Week 1](https://github.com/DragonSake/web-app-from-scratch-2223/wiki/Week-1)
 
 ## Notes
