@@ -49,4 +49,14 @@ random.addEventListener("click", function() {
 });
 ```
 
-D
+***
+
+Daarnaast heb ik toegevoegd dat bij een auteur die geen naam heeft, Onbekend komt te staan.
+
+Dat heb ik gedaan met de volgende code:
+
+```
+if (data[counter].author == null){
+        p.textContent =  `~ ${'Onbekend'} `;
+    }
+```
