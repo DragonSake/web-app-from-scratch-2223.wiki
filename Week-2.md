@@ -95,3 +95,10 @@ Situatie waar de data nog gefetcht moet worden. Of geen internet connectie.
 ### Schetsen
 
 ![States](https://user-images.githubusercontent.com/40611000/220144080-e4b767f9-7fc5-4266-8d74-fa7ea998d950.PNG)
+
+# Vrijdag 17 februari 2023
+
+Feedback:
+* Kijk naar de juiste manier om quotes te plaatsen. (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
+* Var data, var counter = 0; (het is hier beter om let te gebruiken)
+* 
