@@ -6,6 +6,8 @@
 
 ### Modules
 
+Ik heb de functie in een ander Javascript bestand gezet en die func.js genoemd. Vervolgens had ik die in head van het HTML bestand gezet, maar dat was niet nodig dus ik heb die eruit gehaald.
+
 ![image](https://user-images.githubusercontent.com/40611000/220131078-1055bb47-59d7-405c-a621-4f2901e4c08b.png)
 
 ![image](https://user-images.githubusercontent.com/40611000/220130955-493330ef-5498-4910-a9d2-9ea0808ef173.png)
