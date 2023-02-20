@@ -107,4 +107,4 @@ Feedback:
 
 ### Hoe ziet het er tot nu toe uit
 
-![W2](https://user-images.githubusercontent.com/40611000/220149880-b54e68e8-a049-43d8-acce-4a8cf34e17a8.PNG)
+![W2](https://user-images.githubusercontent.com/40611000/220150131-f140f3c3-ba49-479b-89fb-6034bdd86b1d.PNG)
