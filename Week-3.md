@@ -12,7 +12,7 @@ Ik heb de functie in een ander Javascript bestand gezet en die func.js genoemd. 
 
 ***
 
-Eerst had ik alleen de import regel, maar dat werkte niet. Daarna heb ik het kunnen fixen door sommige data te exporteren.
+Eerst had ik alleen de import regel, maar dat werkte niet. Daarna heb ik het kunnen fixen door sommige data te exporteren. (Met hulp van Jesse en Jeffrey).
 
 ![image](https://user-images.githubusercontent.com/40611000/220130955-493330ef-5498-4910-a9d2-9ea0808ef173.png)
 
