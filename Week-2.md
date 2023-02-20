@@ -103,3 +103,4 @@ Feedback:
 * Var data, var counter = 0; (het is hier beter om let te gebruiken)
 * Als je bij de laatste quote bent, kan je niet meer verder.
 * Als je bij de eerste quote bent, kan je niet terug.
+* Let op px, maak het responsive.
