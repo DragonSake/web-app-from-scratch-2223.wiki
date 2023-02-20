@@ -104,3 +104,7 @@ Feedback:
 * Als je bij de laatste quote bent, kan je niet meer verder.
 * Als je bij de eerste quote bent, kan je niet terug.
 * Let op px, maak het responsive.
+
+### Hoe ziet het er tot nu toe uit
+
+![W2](https://user-images.githubusercontent.com/40611000/220149880-b54e68e8-a049-43d8-acce-4a8cf34e17a8.PNG)
