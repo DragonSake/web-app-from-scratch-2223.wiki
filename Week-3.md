@@ -12,6 +12,8 @@ Ik heb de functie in een ander Javascript bestand gezet en die func.js genoemd. 
 
 ***
 
+Eerst had ik alleen de import regel, maar dat werkte niet. Daarna heb ik het kunnen fixen door sommige data te exporteren.
+
 ![image](https://user-images.githubusercontent.com/40611000/220130955-493330ef-5498-4910-a9d2-9ea0808ef173.png)
 
 ![image](https://user-images.githubusercontent.com/40611000/220131202-6762d3ea-6626-4761-8026-a557c53b3c03.png)
