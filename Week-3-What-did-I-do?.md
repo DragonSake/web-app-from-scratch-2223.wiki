@@ -35,7 +35,7 @@ import {p} from './js.js'
 
 ***
 
-### Issues
+### Issues en toevoegingen
 
 Als je bij de laatste quote bent, kan je niet meer verder.
 
