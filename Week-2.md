@@ -53,6 +53,8 @@ UI stack
 * Error state
 * Ideal state
 
+***
+
 Ideal state
 De ideale staat, waar alles werkt naar behoren.
 
