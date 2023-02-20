@@ -99,6 +99,31 @@ Situatie waar de data nog gefetcht moet worden. Of geen internet connectie.
 # Vrijdag 17 februari 2023
 
 Feedback:
-* Kijk naar de juiste manier om quotes te plaatsen. (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
-* Var data, var counter = 0; (het is hier beter om let te gebruiken)
-* 
+1. Kijk naar de juiste manier om quotes te plaatsen. (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)
+2. Var data, var counter = 0; (het is hier beter om let te gebruiken)
+3. Als je bij de laatste quote bent, kan je niet meer verder.
+4. Als je bij de eerste quote bent, kan je niet terug.
+
+Dit heb ik gefixt met deze code:
+
+```
+function prevnext(data) {
+    if (counter > 1642){
+        counter = 0;
+    }else if (counter < 0){
+        counter = 1642;
+    }
+
+    const quote = data[counter].text
+    const naam = data[counter].author
+
+    h2.textContent = `${quote} `;
+    p.textContent =  `~ ${naam} `;
+}
+
+random.addEventListener("click", function() {
+    counter = Math.floor(Math.random() * 1642);
+    prevnext(data);
+});
+```
+
