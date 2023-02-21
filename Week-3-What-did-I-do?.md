@@ -31,31 +31,20 @@ import {p} from './js.js'
 
 ***
 
-### Issues en toevoegingen
+### Toevoegingen en issues
 
-Als je bij de laatste quote bent, kan je niet meer verder.
+Ik heb een achtergrond toegevoegd.
 
-Als je bij de eerste quote bent, kan je niet terug.
-
-Dit heb ik gefixt met deze code:
-
-```JS
-function prevnext(data) {
-    if (counter > 1642){
-        counter = 0;
-    }else if (counter < 0){
-        counter = 1642;
-    }
-
-    const quote = data[counter].text
-    const naam = data[counter].author
-
-    h2.textContent = `${quote} `;
-    p.textContent =  `~ ${naam} `;
+```CSS
+body{
+  background-image: url('../images/bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 90vh;
+  overflow: hidden;
 }
 ```
 
-***
 Ik heb de h2 en p veranderd naar blockquote en figcaption
 
 ```HTML
@@ -87,6 +76,32 @@ if (data[counter].author == null){
         p.textContent =  `~ ${'Onbekend'} `;
     }
 ```
+
+***
+
+Als je bij de laatste quote bent, kan je niet meer verder.
+
+Als je bij de eerste quote bent, kan je niet terug.
+
+Dit heb ik gefixt met deze code:
+
+```JS
+function prevnext(data) {
+    if (counter > 1642){
+        counter = 0;
+    }else if (counter < 0){
+        counter = 1642;
+    }
+
+    const quote = data[counter].text
+    const naam = data[counter].author
+
+    h2.textContent = `${quote} `;
+    p.textContent =  `~ ${naam} `;
+}
+```
+
+***
 
 ### Hoe ver ben ik nu?
 
