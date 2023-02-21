@@ -1,9 +1,5 @@
 # Maandag 20 februari 2023
 
-### Routes
-
-***
-
 ### Modules
 
 Ik heb de functie in een ander Javascript bestand gezet en die func.js genoemd. Vervolgens had ik die in head van het HTML bestand gezet, maar dat was niet nodig dus ik heb die eruit gehaald.
