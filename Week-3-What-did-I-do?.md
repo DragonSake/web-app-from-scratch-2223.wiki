@@ -91,3 +91,7 @@ if (data[counter].author == null){
         p.textContent =  `~ ${'Onbekend'} `;
     }
 ```
+
+### Hoe ver ben ik nu?
+
+![W3](https://user-images.githubusercontent.com/40611000/220303104-d3b31623-1093-40a0-b9a8-66dc5a2ebade.PNG)
