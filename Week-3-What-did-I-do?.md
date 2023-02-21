@@ -45,6 +45,8 @@ body{
 }
 ```
 
+***
+
 Ik heb de h2 en p veranderd naar blockquote en figcaption
 
 ```HTML
