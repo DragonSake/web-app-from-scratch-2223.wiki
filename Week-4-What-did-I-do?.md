@@ -1,0 +1,3 @@
+Bron loading image:
+
+https://www.google.com/search?q=loading+gif&tbm=isch&ved=2ahUKEwiv_5rdtcn9AhVf7rsIHUIjCVoQ2-cCegQIABAA&oq=loading+gif&gs_lcp=CgNpbWcQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBAgAEB4yBAgAEB4yBAgAEB46BAgjECc6BAgAEENQmQRYxQdg1whoAHAAeACAAWGIAcYCkgEBNZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=ZPgGZK-9C9_c7_UPwsak0AU&bih=691&biw=1463#imgrc=L6frLyk-WNG0ZM
