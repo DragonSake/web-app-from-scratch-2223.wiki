@@ -68,6 +68,8 @@ function fixNullAuthor(onbekend){
 }
 ```
 
+***
+
 Met deze functie zet ik door middel van een loop, 5 quotes onder elkaar. 
 
 ```JS
