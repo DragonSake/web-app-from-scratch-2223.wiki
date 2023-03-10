@@ -4,6 +4,8 @@ Ik heb de search gestyled, loading/error state toegevoegd en de array met quotes
 
 Dit returned nu een nieuwe array met quotes die maar 99 karakters hebben.
 
+![l](https://user-images.githubusercontent.com/40611000/224281415-a1722970-1e22-425f-b7f8-4764c16f3fb6.PNG)
+
 ```JS
 export async function fetchData (){
     const url = "https://type.fit/api/quotes/"
