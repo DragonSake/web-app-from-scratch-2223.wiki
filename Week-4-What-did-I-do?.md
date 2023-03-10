@@ -1,0 +1,9 @@
+# Maandag 27 februari - zondag 5 maart 2023
+
+Ik heb een section toegevoegd met daarin een input om te searchen.
+
+Ik wil nog een list met quotes laten zien in het rechter kolom. (Als een soort see more).
+
+Daaraan wil ik nog een loading state aan toevoegen.
+
+![Webw4](https://user-images.githubusercontent.com/40611000/224272170-430b17ec-cd07-45e4-938f-dcff7d65f898.PNG)
