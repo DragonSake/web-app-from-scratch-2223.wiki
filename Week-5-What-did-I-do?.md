@@ -85,11 +85,11 @@ for (let i = 1; i < 6; i++) {
     li.innerHTML = `
         <h2>${quote}</h2>
         <p>~${naam}</p>
-        </a>
     `;
     section.appendChild(li);
+  }
 }
-}
+```
 
 ***
 
