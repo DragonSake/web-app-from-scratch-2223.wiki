@@ -1,6 +1,8 @@
 # Maandag 6 maart 2023
 
-Ik heb de search gestyled, loading/error state toegevoegd.
+Ik heb de search gestyled, loading/error state toegevoegd en de array met quotes gefilterd.
+
+Dit returned nu een nieuwe array met quotes die maar 99 karakters hebben.
 
 ```JS
 export async function fetchData (){
@@ -66,20 +68,26 @@ function fixNullAuthor(onbekend){
 }
 ```
 
-***
+Met deze functie zet ik door middel van een loop, 5 quotes onder elkaar. 
 
 ```JS
-function handleRoutes() {
- routie({ '': () => {
- fetchData();
-},
-'details/:author': (author) => {
-artData(author);
-}})
-}
+function lijstje(data){
+    const section = document.querySelector('#quoten')
 
-handleRoutes();
-```
+for (let i = 1; i < 6; i++) {
+    var counter = Math.floor(Math.random() * data.length - 1);
+    const quote = data[counter].text
+    const naam = data[counter].author
+
+    const li = document.createElement('li');
+    li.innerHTML = `
+        <h2>${quote}</h2>
+        <p>~${naam}</p>
+        </a>
+    `;
+    section.appendChild(li);
+}
+}
 
 ***
 
