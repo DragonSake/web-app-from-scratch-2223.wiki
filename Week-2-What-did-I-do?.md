@@ -40,37 +40,3 @@ https://type.fit/api/quotes (gebruikte API)
 ### Hoe ziet het er tot nu toe uit
 
 ![W2](https://user-images.githubusercontent.com/40611000/220150131-f140f3c3-ba49-479b-89fb-6034bdd86b1d.PNG)
-
-```HTML
-<body>
-  <main>
-    <section>
-      <h1>
-        Quote
-      </h1>
-      <h2>
-
-      </h2>
-      <p>
-
-      </p>
-      <hr>
-
-      <ul>
-      <li>
-      <button type="button">Previous quote</button>
-    </li>
-    <li>
-      <button type="button">Random quote</button>
-      </li>
-      <li>
-      <button type="button">Next quote</button>
-      </li>
-    </ul>
-    </section>
-  </main>
-  
-
-  <script src="./scripts/js.js"></script>
-</body>
-```
