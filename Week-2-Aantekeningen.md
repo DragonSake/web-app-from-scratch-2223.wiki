@@ -15,7 +15,7 @@ Open, onload, onerror, send
 
 Onload callback functie
 
-# Dinsdag 21 februari 2023
+# Dinsdag 14 februari 2023
 
 ### Aantekeningen college
 
