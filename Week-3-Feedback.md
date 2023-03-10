@@ -4,12 +4,12 @@ Dit kan je chainen
 
 ```JS
 import {counter} from './js.js'
-import {h2} from './js.js'
-import {p} from './js.js'
+import {blockquote} from './js.js'
+import {figcaption} from './js.js'
 ```
 
 Naar
 
 ```JS
-import {counter, blockquote, figcaption, setCounterToValue} from './js.js'
-```JS
+import {counter, blockquote, figcaption} from './js.js'
+```
