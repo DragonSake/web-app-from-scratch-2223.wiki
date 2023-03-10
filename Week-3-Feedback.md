@@ -14,6 +14,8 @@ Naar
 import {counter, blockquote, figcaption} from './js.js'
 ```
 
+***
+
 ### Wat wil ik nog gaan doen?
 
 * Filter/search 
