@@ -15,6 +15,25 @@ function prevnext(data) {
     //     setTimeout(typeWriter, speed);
 ```
 
+***
+
+Ik heb geprobeerd om een routie toe te voegen
+
+```JS
+function handleRoutes() {
+ routie({ '': () => {
+ fetchData();
+},
+'details/:author': (author) => {
+artData(author);
+}})
+}
+
+handleRoutes();
+```
+
+***
+
 Ik heb een section toegevoegd met daarin een input om te searchen.
 
 Ik wil nog een list met quotes laten zien in het rechter kolom. (Als een soort see more).
