@@ -15,6 +15,12 @@ Open, onload, onerror, send
 
 Onload callback functie
 
+***
+
+![Event loop ma13feb](https://user-images.githubusercontent.com/40611000/224268562-f6079527-6cfc-46ed-8245-9e903bb00bbf.PNG)
+
+***
+
 # Dinsdag 14 februari 2023
 
 ### Aantekeningen college
