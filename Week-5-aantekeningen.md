@@ -1,5 +1,6 @@
 Maandag 6 maart 2023
 
+```JS
 const dataArray = [1,2,3,4,5];
 
 for(let i = 0; i < 5; i++){
@@ -22,3 +23,5 @@ const newArray = dataArray
 })
 
 console.log(newArray);
+
+```
