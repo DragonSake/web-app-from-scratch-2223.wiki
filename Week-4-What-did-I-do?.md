@@ -1,5 +1,20 @@
 # Maandag 27 februari - zondag 5 maart 2023
 
+Ik heb geprobeerd om een typewriter toe te voegen
+
+```JS
+function prevnext(data) {
+    if (counter > 1642){
+        counter = 0;
+    }else if (counter < 0){
+        counter = 1642;
+    // }else if (i < txt.length) {
+    //     txt = h2;
+    //     document.getElementById("typewriter").innerHTML += h2.charAt(i);
+    //     i++;
+    //     setTimeout(typeWriter, speed);
+```
+
 Ik heb een section toegevoegd met daarin een input om te searchen.
 
 Ik wil nog een list met quotes laten zien in het rechter kolom. (Als een soort see more).
